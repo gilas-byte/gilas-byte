@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Guilherme Anselmo&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 2, Total Commits  (last year) : 311, Total PRs: 10, Total Issues: 2, Contributed to (last year): 2</desc>
+        <desc id="descId">Total Stars Earned: 1, Total Commits  (last year) : 311, Total PRs: 10, Total Issues: 2, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 189.56240495987734;
+        stroke-dashoffset: 191.14188844584504;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >2</text>
+      >1</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >2</text>
+      >4</text>
     </g>
   </g>
     </svg>
